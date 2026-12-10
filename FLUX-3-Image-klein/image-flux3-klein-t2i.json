@@ -475,18 +475,18 @@
         "Node name for S&R": "UNETLoader",
         "models": [
           {
-            "name": "flux3_image_klein_int8_convrot.safetensors",
-            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/diffusion_models/flux3_image_klein_int8_convrot.safetensors",
+            "name": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/diffusion_models/flux3-image-klein-int8-convrot.safetensors",
             "directory": "diffusion_models"
           }
         ]
       },
       "widgets_values": [
-        "flux-3-image\\flux3_image_klein_int8_convrot.safetensors",
+        "flux-3-image\\flux3-image-klein-int8-convrot.safetensors",
         "default"
       ],
       "widgets_values_named": {
-        "unet_name": "flux-3-image\\flux3_image_klein_int8_convrot.safetensors",
+        "unet_name": "flux-3-image\\flux3-image-klein-int8-convrot.safetensors",
         "weight_dtype": "default"
       },
       "color": "#223",
