@@ -186,11 +186,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "fig-16.png",
+        "input.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "fig-16.png",
+        "image": "input.png",
         "upload": "image"
       }
     }
