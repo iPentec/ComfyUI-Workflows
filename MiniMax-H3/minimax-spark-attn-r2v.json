@@ -8,8 +8,8 @@
       "id": 92,
       "type": "SaveVideo",
       "pos": [
-        1125.4099999999999,
-        5343.16
+        1003.96765,
+        4142.3154287
       ],
       "size": [
         338.9375,
@@ -53,8 +53,8 @@
       "id": 115,
       "type": "ResolutionSelector",
       "pos": [
-        -1601.1499999999999,
-        5590.160000000001
+        -1389.6199999999997,
+        5026.9052575399
       ],
       "size": [
         270,
@@ -104,8 +104,8 @@
       "id": 119,
       "type": "VAELoader",
       "pos": [
-        -1980,
-        5290
+        -1956.4499999999998,
+        4102.3154287
       ],
       "size": [
         640,
@@ -148,8 +148,8 @@
       "id": 120,
       "type": "VAELoader",
       "pos": [
-        -1980,
-        5445.16
+        -1956.4499999999998,
+        4252.3154287
       ],
       "size": [
         650,
@@ -192,8 +192,8 @@
       "id": 121,
       "type": "VAEDecodeAudio",
       "pos": [
-        565.4099999999999,
-        5433.16
+        421.5476500000002,
+        4232.3154287
       ],
       "size": [
         230,
@@ -235,8 +235,8 @@
       "id": 122,
       "type": "VAEDecode",
       "pos": [
-        565.4099999999999,
-        5283.16
+        421.5476500000002,
+        4082.3154286999993
       ],
       "size": [
         230,
@@ -360,8 +360,8 @@
       "id": 125,
       "type": "SamplerCustomAdvanced",
       "pos": [
-        283.9974933000001,
-        4876.0583822
+        179.93749330000014,
+        4782.9052575399
       ],
       "size": [
         230,
@@ -463,7 +463,7 @@
       "id": 127,
       "type": "UNETLoader",
       "pos": [
-        -1982.2923499999997,
+        -1956.4499999999998,
         4452
       ],
       "size": [
@@ -508,8 +508,8 @@
       "id": 128,
       "type": "CLIPLoader",
       "pos": [
-        -1978.79,
-        4936.05
+        -1956.4499999999998,
+        4842.9052575399
       ],
       "size": [
         640,
@@ -593,8 +593,8 @@
       "id": 130,
       "type": "CreateVideo",
       "pos": [
-        835.4099999999999,
-        5343.16
+        692.7576500000001,
+        4142.3154287
       ],
       "size": [
         270,
@@ -649,8 +649,8 @@
       "id": 131,
       "type": "ComfyMathExpression",
       "pos": [
-        -1296.4499999999998,
-        5816.860000000001
+        -1089.6199999999997,
+        5260.9052575399
       ],
       "size": [
         225,
@@ -717,8 +717,8 @@
       "id": 132,
       "type": "PrimitiveFloat",
       "pos": [
-        -1596.4499999999998,
-        5816.860000000001
+        -1389.6199999999997,
+        5260.9052575399
       ],
       "size": [
         270,
@@ -756,8 +756,8 @@
       "id": 136,
       "type": "MiniMaxH3ReferenceToVideo",
       "pos": [
-        -732.4580765823001,
-        4936.0752575399
+        -745.9374933000001,
+        4842.9052575399
       ],
       "size": [
         410,
@@ -912,8 +912,8 @@
       "id": 137,
       "type": "LoadImage",
       "pos": [
-        -1982.2923499999997,
-        5588.470510000001
+        -1762.6523499999996,
+        5026.9052575399
       ],
       "size": [
         290,
@@ -943,11 +943,11 @@
         }
       ],
       "widgets_values": [
-        "image-small.png",
+        "input.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "image-small.png",
+        "image": "input.png",
         "upload": "image"
       }
     },
@@ -955,8 +955,8 @@
       "id": 138,
       "type": "PrimitiveStringMultiline",
       "pos": [
-        -1741.8479758299995,
-        6012.36218259
+        -1533.2762499999997,
+        5467.862182590001
       ],
       "size": [
         668.65625,
@@ -982,10 +982,10 @@
       ],
       "title": "Input Text (Prompt)",
       "widgets_values": [
-        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Live-action, cinematic, a wide low-angle shot frames the long line of black railroad tank cars shown in <Picture 1>, preserving the \"CBTX 728035\" markings, the orange hazard placards reading \"1267\", the curving rail tracks in the foreground, the distant refinery structures on the left, and the early-morning sky with scattered clouds. The camera holds a static shot on the completely stationary train; for the first two seconds, every tank car stands perfectly still on the rails with no movement at all. Then a low metallic jolt travels along the train as the couplers take up slack one by one, and the tank cars begin to creep forward almost imperceptibly, moving away from the viewer toward the vanishing point deep in the frame. The train accelerates very gradually, its wheels turning slowly at first and then slightly faster, while one more black tank car enters the frame from the right edge; this car is the very last car of the train, with a small flashing red end-of-train device mounted on its rear coupler, and no other cars follow behind it. As the final tank car passes through the frame and recedes into the distance, the rails it vacates become fully visible, revealing the empty track stretching toward the horizon while the tracks, ballast, and switch stand in the foreground stay completely motionless.\n\noverall_soundscape: The scene opens in near silence with only a light breeze and a distant industrial hum. A series of metallic clanks ripples down the train as the couplers stretch, followed by a slow, heavy groan of steel wheels starting to turn, building into a gentle rhythmic clacking that gradually fades as the train recedes and the last car passes.\n\nnon_diegetic_music: N/A"
+        ""
       ],
       "widgets_values_named": {
-        "value": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Live-action, cinematic, a wide low-angle shot frames the long line of black railroad tank cars shown in <Picture 1>, preserving the \"CBTX 728035\" markings, the orange hazard placards reading \"1267\", the curving rail tracks in the foreground, the distant refinery structures on the left, and the early-morning sky with scattered clouds. The camera holds a static shot on the completely stationary train; for the first two seconds, every tank car stands perfectly still on the rails with no movement at all. Then a low metallic jolt travels along the train as the couplers take up slack one by one, and the tank cars begin to creep forward almost imperceptibly, moving away from the viewer toward the vanishing point deep in the frame. The train accelerates very gradually, its wheels turning slowly at first and then slightly faster, while one more black tank car enters the frame from the right edge; this car is the very last car of the train, with a small flashing red end-of-train device mounted on its rear coupler, and no other cars follow behind it. As the final tank car passes through the frame and recedes into the distance, the rails it vacates become fully visible, revealing the empty track stretching toward the horizon while the tracks, ballast, and switch stand in the foreground stay completely motionless.\n\noverall_soundscape: The scene opens in near silence with only a light breeze and a distant industrial hum. A series of metallic clanks ripples down the train as the couplers stretch, followed by a slow, heavy groan of steel wheels starting to turn, building into a gentle rhythmic clacking that gradually fades as the train recedes and the last car passes.\n\nnon_diegetic_music: N/A"
+        "value": ""
       },
       "color": "#322",
       "bgcolor": "#533"
@@ -994,7 +994,7 @@
       "id": 146,
       "type": "ApplyMiniMaxH3FirstBlockCache",
       "pos": [
-        -732.4580765823001,
+        -657.4701499999992,
         4452
       ],
       "size": [
@@ -1047,7 +1047,7 @@
       "id": 150,
       "type": "BlockSparseAttention",
       "pos": [
-        -1204.8812499999995,
+        -1127.4412499999994,
         4452
       ],
       "size": [
@@ -1317,10 +1317,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.5131581182307067,
+      "scale": 1.1,
       "offset": [
-        2493.305242272208,
-        -3958.2134628369026
+        2331.7689958358433,
+        -3978.726976873282
       ]
     },
     "frontendVersion": "1.62.3",

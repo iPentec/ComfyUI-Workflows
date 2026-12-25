@@ -8,8 +8,8 @@
       "id": 92,
       "type": "SaveVideo",
       "pos": [
-        1302.9562500000006,
-        5291.987499999999
+        1122.7908221893636,
+        3960.3331580405757
       ],
       "size": [
         600.65625,
@@ -53,8 +53,8 @@
       "id": 114,
       "type": "LoadImage",
       "pos": [
-        -1452.4631921487612,
-        5565.449446280992
+        -1582.4491903729236,
+        4869.71486530976
       ],
       "size": [
         352.109375,
@@ -96,8 +96,8 @@
       "id": 115,
       "type": "ResolutionSelector",
       "pos": [
-        -1371.9300671487604,
-        6101.1490650826445
+        -1500.3398153729236,
+        5394.274065082658
       ],
       "size": [
         270,
@@ -144,8 +144,8 @@
       "id": 119,
       "type": "ImageScaleToTotalPixels",
       "pos": [
-        -2281.6856249999996,
-        5654.2225
+        -2171.9435048098208,
+        4885.587265320848
       ],
       "size": [
         280,
@@ -191,8 +191,8 @@
       "id": 120,
       "type": "GetImageSize",
       "pos": [
-        -1952.7722049863914,
-        5658.884473767254
+        -1852.1963475913722,
+        4885.587265320848
       ],
       "size": [
         230,
@@ -235,8 +235,8 @@
       "id": 121,
       "type": "VAELoader",
       "pos": [
-        -2157.7722049863914,
-        5259.540398933481
+        -2145.0434891800596,
+        3912.8528989335073
       ],
       "size": [
         640,
@@ -279,12 +279,12 @@
       "id": 122,
       "type": "VAELoader",
       "pos": [
-        -2167.7722049863914,
-        5411.020658040549
+        -2155.0434891800596,
+        4064.3331580405757
       ],
       "size": [
-        650,
-        86
+        650.0000000000001,
+        85.99999999999956
       ],
       "flags": {},
       "order": 4,
@@ -322,8 +322,8 @@
       "id": 123,
       "type": "VAEDecodeAudio",
       "pos": [
-        675.2924390715183,
-        5391.020658040549
+        534.7825185142167,
+        4044.3331580405757
       ],
       "size": [
         230,
@@ -365,8 +365,8 @@
       "id": 124,
       "type": "VAEDecode",
       "pos": [
-        675.4689254109155,
-        5239.540398933481
+        534.9590048536139,
+        3892.8528989335073
       ],
       "size": [
         230,
@@ -409,7 +409,7 @@
       "type": "KSamplerSelect",
       "pos": [
         -238.28806250000025,
-        4421.090062500001
+        4401.6235813853245
       ],
       "size": [
         370,
@@ -444,8 +444,8 @@
       "id": 126,
       "type": "BasicScheduler",
       "pos": [
-        -228.28806250000025,
-        4561.090062500001
+        -233.34488068181827,
+        4531.9644904762345
       ],
       "size": [
         370,
@@ -490,8 +490,8 @@
       "id": 127,
       "type": "SamplerCustomAdvanced",
       "pos": [
-        284.2496721923493,
-        4735.587241308654
+        264.4422819867626,
+        4624.391952820848
       ],
       "size": [
         230,
@@ -553,7 +553,7 @@
       "type": "BasicGuider",
       "pos": [
         -238.28806250000025,
-        4301.090062500001
+        4281.282672294415
       ],
       "size": [
         360,
@@ -594,11 +594,11 @@
       "type": "UNETLoader",
       "pos": [
         -2155.0434891800596,
-        4297.142392045458
+        4277.335001839871
       ],
       "size": [
-        640,
-        90
+        655.9184891800596,
+        90.0000000000002
       ],
       "flags": {},
       "order": 6,
@@ -639,7 +639,7 @@
       "type": "CLIPLoader",
       "pos": [
         -2155.0434891800596,
-        4795.808522727273
+        4684.391952820848
       ],
       "size": [
         634.5425683873364,
@@ -686,7 +686,7 @@
       "type": "RandomNoise",
       "pos": [
         -233.34488068181827,
-        4150.749153409091
+        4130.941763203505
       ],
       "size": [
         360,
@@ -723,8 +723,8 @@
       "id": 132,
       "type": "CreateVideo",
       "pos": [
-        974.0125000000003,
-        5290.987499999998
+        808.7866703517901,
+        3960.3331580405757
       ],
       "size": [
         270,
@@ -779,8 +779,8 @@
       "id": 133,
       "type": "MiniMaxH3ImageToVideo",
       "pos": [
-        -909.9638713842965,
-        4795.808522727273
+        -1114.7737132895766,
+        4684.391952820848
       ],
       "size": [
         625.375,
@@ -859,13 +859,13 @@
         }
       ],
       "widgets_values": [
-        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] 2D-animated, anime style with soft painterly lighting, the young woman shown in <Picture 1> stands at the top of the sunlit stone staircase of the whitewashed seaside town, preserving her blond hair with the red ribbon, blue cardigan, white dress, and beige backpack. She turns her head forward and walks down the steps away from the camera at a relaxed pace. The camera pushes in at slow speed, physically moving forward and descending the staircase directly behind her, matching her walking pace so that her back-view figure stays at a nearly constant size and remains centered in the frame throughout the shot. The camera pedestals down gradually step by step together with her descent, keeping the same slightly high angle over her shoulder. As the camera travels forward, the blue doors, potted flowers, and white walls on both sides continuously slide past the edges of the frame and recede behind the camera, while new steps and buildings further down the street keep entering the frame from the center, confirming forward motion. The gray tabby cat trots ahead of her down the stairs. Her dress and hair sway gently with each step as sunlight flickers across her shoulders, and the distant sea remains visible at the top of the frame.\n\noverall_soundscape: Soft footsteps tap rhythmically on the stone steps beneath a gentle coastal breeze. Fabric rustles lightly with her movement, distant seagulls call over the town, and faint waves are audible far below.\n\nnon_diegetic_music: A light acoustic guitar arpeggio at a moderate slow tempo, joined by soft strings and occasional glockenspiel notes that sustain evenly throughout.",
+        "",
         1344,
         768,
         73
       ],
       "widgets_values_named": {
-        "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] 2D-animated, anime style with soft painterly lighting, the young woman shown in <Picture 1> stands at the top of the sunlit stone staircase of the whitewashed seaside town, preserving her blond hair with the red ribbon, blue cardigan, white dress, and beige backpack. She turns her head forward and walks down the steps away from the camera at a relaxed pace. The camera pushes in at slow speed, physically moving forward and descending the staircase directly behind her, matching her walking pace so that her back-view figure stays at a nearly constant size and remains centered in the frame throughout the shot. The camera pedestals down gradually step by step together with her descent, keeping the same slightly high angle over her shoulder. As the camera travels forward, the blue doors, potted flowers, and white walls on both sides continuously slide past the edges of the frame and recede behind the camera, while new steps and buildings further down the street keep entering the frame from the center, confirming forward motion. The gray tabby cat trots ahead of her down the stairs. Her dress and hair sway gently with each step as sunlight flickers across her shoulders, and the distant sea remains visible at the top of the frame.\n\noverall_soundscape: Soft footsteps tap rhythmically on the stone steps beneath a gentle coastal breeze. Fabric rustles lightly with her movement, distant seagulls call over the town, and faint waves are audible far below.\n\nnon_diegetic_music: A light acoustic guitar arpeggio at a moderate slow tempo, joined by soft strings and occasional glockenspiel notes that sustain evenly throughout.",
+        "prompt": "",
         "width": 1344,
         "height": 768,
         "length": 73
@@ -875,8 +875,8 @@
       "id": 134,
       "type": "ComfyMathExpression",
       "pos": [
-        -1459.125,
-        6323.250000000001
+        -1590.3398153729236,
+        5620.145764855556
       ],
       "size": [
         360,
@@ -943,8 +943,8 @@
       "id": 135,
       "type": "PrimitiveFloat",
       "pos": [
-        -1769.125,
-        6323.250000000001
+        -1900.3398153729236,
+        5620.145764855556
       ],
       "size": [
         270,
@@ -981,7 +981,7 @@
       "type": "ApplyMiniMaxH3FirstBlockCache",
       "pos": [
         -643.779841316023,
-        4297.142392045458
+        4277.335001839871
       ],
       "size": [
         290.71875,
@@ -1034,7 +1034,7 @@
       "type": "BlockSparseAttention",
       "pos": [
         -1114.7737132895766,
-        4297.142392045458
+        4277.335001839871
       ],
       "size": [
         410,
@@ -1227,22 +1227,6 @@
       "MODEL"
     ],
     [
-      248,
-      135,
-      0,
-      134,
-      1,
-      "FLOAT"
-    ],
-    [
-      282,
-      129,
-      0,
-      140,
-      0,
-      "MODEL"
-    ],
-    [
       240,
       123,
       0,
@@ -1283,6 +1267,22 @@
       "IMAGE"
     ],
     [
+      248,
+      135,
+      0,
+      134,
+      1,
+      "FLOAT"
+    ],
+    [
+      282,
+      129,
+      0,
+      140,
+      0,
+      "MODEL"
+    ],
+    [
       243,
       132,
       0,
@@ -1300,10 +1300,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.6068965517241498,
+      "scale": 0.6675862068965648,
       "offset": [
-        2515.8024677533695,
-        -4266.805969998545
+        2847.9297368327243,
+        -3676.7427578794122
       ]
     }
   },
